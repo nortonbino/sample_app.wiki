@@ -60,3 +60,27 @@ irb(main):020:0> s = "onomatopoeia"
 irb(main):021:0> puts "It's a palindrome!" if s == s.reverse
 => nil
 ``` 
+
+## 4.2.4
+### Ex 1) By replacing FILL_IN with the appropriate comparison test shown in Listing 4.10, define a method for testing palindromes. Hint: Use the comparison shown in Listing 4.9. 
+``` 
+irb(main):018:0> palindrome_tester s
+It's not a palindrome.
+=> nil
+irb(main):019:0> 
+``` 
+### Ex 2) By running your palindrome tester on “racecar” and “onomatopoeia”, confirm that the first is a palindrome and the second isn’t. 
+``` 
+irb(main):023:0> s = "racecar"
+=> "racecar"
+irb(main):024:0> palindrome_tester s
+It's a palindrome!
+
+irb(main):026:0> s = "onomatopoeia"
+=> "onomatopoeia"
+irb(main):027:0> palindrome_tester s
+It's not a palindrome.
+
+
+``` 
+
