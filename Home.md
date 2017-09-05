@@ -89,3 +89,69 @@ It's not a palindrome.
 => true
 ``` 
 
+## 4.3.1
+### Ex 1) Assign a to be to the result of splitting the string “A man, a plan, a canal, Panama” on comma-space. 
+``` 
+irb(main):031:0> a = "A man, a plan, a canal, Panama".split
+=> ["A", "man,", "a", "plan,", "a", "canal,", "Panama"]
+``` 
+### Ex 2) Assign s to the string resulting from joining a on nothing.  
+``` 
+irb(main):035:0> s = a.join("")
+=> "Aman,aplan,acanal,Panama"
+``` 
+
+### Ex 3) Split s on whitespace and rejoin on nothing. Use the palindrome test from Listing 4.10 to confirm that the resulting string s is not a palindrome by the current definition. Using the downcase method, show that s.downcase is a palindrome.  
+``` 
+irb(main):035:0> s = a.join("")
+=> "Aman,aplan,acanal,Panama"
+``` 
+## 4.3.2
+### Ex 1) Using the range 0..16, print out the first 17 powers of 2.
+``` 
+irb(main):036:0> (0..16).each do |number|
+irb(main):037:1* puts number * number
+irb(main):038:1> end
+0
+1
+4
+9
+16
+25
+36
+49
+64
+81
+100
+121
+144
+169
+196
+225
+256
+=> 0..16
+``` 
+
+### Ex 2) Define a method called yeller that takes in an array of characters and returns a string with an ALLCAPS version of the input. Verify that yeller([’o’, ’l’, ’d’]) returns "OLD". Hint: Combine map, upcase, and join.   
+``` 
+irb(main):039:0> def yeller(x)
+irb(main):040:1> yel = x.map do |a|
+irb(main):041:2* a.upcase
+irb(main):042:2> end
+irb(main):043:1> yel.join
+irb(main):044:1> end
+=> :yeller
+irb(main):045:0> yeller(['o','l','d'])
+=> "OLD"
+``` 
+
+### Ex 3) Define a method called random_subdomain that returns a randomly generated string of eight letters. 
+``` 
+irb(main):046:0> def random_subdomain
+irb(main):047:1> (0...8).map { ('a'..'z').to_a[rand(26)] }.join
+irb(main):048:1> end
+=> :random_subdomain
+irb(main):049:0> puts random_subdomain
+azohnldo
+``` 
+
