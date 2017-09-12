@@ -23,3 +23,18 @@
     Still there.
 ```
 
+## 5.1.3
+
+### Ex 1) 
+ ```<%= render 'head' %>```
+
+ ```
+_head.html.erb
+
+ <head>
+    <title><%= full_title(yield(:title)) %></title>
+    <%= render 'layouts/rails_default' %>
+    <%= render 'layouts/shim' %>
+  </head>
+
+```
