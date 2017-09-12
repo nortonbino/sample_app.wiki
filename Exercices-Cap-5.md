@@ -38,3 +38,9 @@ _head.html.erb
   </head>
 
 ```
+
+
+## 5.3.3
+
+### Ex 1) 
+ ```        <li><%= link_to "Help",    helf_path %></li>```
