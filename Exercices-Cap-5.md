@@ -11,3 +11,8 @@
 ### Ex 3) 
 ```<%= image_tag("kitten.jpg", alt: "Cat Image") %>
 ```
+
+## 5.1.2
+
+### Ex 1) 
+ ```curl -OL cdn.learnenough.com/kitten.jpg```
