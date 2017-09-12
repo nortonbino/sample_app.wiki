@@ -40,7 +40,32 @@ _head.html.erb
 ```
 
 
+
 ## 5.3.3
 
 ### Ex 1) 
  ```        <li><%= link_to "Help",    helf_path %></li>```
+
+
+## 5.4.1
+
+### Ex 1) 
+
+ ```
+
+
+
+
+require 'test_helper'
+
+class UsersControllerTest < ActionDispatch::IntegrationTest
+
+  test "should get new" do
+    get signup_path
+    assert_response :success
+  end
+end
+```
+
+
+
