@@ -1,6 +1,6 @@
 # Cap 6
 
-## 6.1
+## 6.1.1
 
 ### Ex1)
 ``` 
@@ -23,4 +23,22 @@ ActiveRecord::Schema.define(version: 20170923154412) do
 
 end
 ```
+
+## 6.1.2
+
+### Ex1)
+```
+irb(main):009:0> x = User.new
+=> #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil>
+irb(main):010:0> x.class
+=> User(id: integer, name: string, email: string, created_at: datetime, updated_at: datetime)
+```
+### Ex2)
+```
+irb(main):003:0> c.class.superclass
+=> ApplicationController
+irb(main):004:0> c.class.superclass.superclass
+=> ActionController::Base
+```
+
 
