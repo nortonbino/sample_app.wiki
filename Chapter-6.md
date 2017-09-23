@@ -41,4 +41,20 @@ irb(main):004:0> c.class.superclass.superclass
 => ActionController::Base
 ```
 
+## 6.1.3
 
+### Ex1)
+``` 
+irb(main):011:0> user.name.class
+=> String
+irb(main):012:0> user.email.class
+=> String
+```
+
+### Ex2)
+```
+irb(main):013:0> user.created_at.class
+=> ActiveSupport::TimeWithZone
+irb(main):014:0> user.updated_at.class
+=> ActiveSupport::TimeWithZone
+```
