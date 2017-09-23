@@ -159,3 +159,19 @@ irb(main):003:0> u.errors.full_messages
 irb(main):005:0> u.errors.messages
 => {:name=>["can't be blank"], :email=>["can't be blank"]}
 ```
+
+## 6.2.3
+
+### Ex1) 
+```
+irb(main):001:0> u = User.new(name: "a" * 51, email: "a" * 244 + "@example.com")
+=> #<User id: nil, name: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...", email: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...", created_at: nil, updated_at: nil>
+irb(main):002:0> u.valid?
+=> false
+```
+
+### Ex2) 
+```
+irb(main):003:0> u.errors.messages
+=> {:name=>["is too long (maximum is 50 characters)"], :email=>["is too long (maximum is 255 characters)"]}
+```
