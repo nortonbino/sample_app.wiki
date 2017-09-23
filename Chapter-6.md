@@ -58,3 +58,24 @@ irb(main):013:0> user.created_at.class
 irb(main):014:0> user.updated_at.class
 => ActiveSupport::TimeWithZone
 ```
+## 6.1.4
+
+### Ex1)
+```
+irb(main):017:0>  User.find_by(name: "Norton")
+  User Load (0.2ms)  SELECT  "users".* FROM "users" WHERE "users"."name" = ? LIMIT ?  [["name", "Norton"], ["LIMIT", 1]]
+=> #<User id: 1, name: "Norton", email: "abc@c.d", created_at: "2017-09-23 16:05:48", updated_at: "2017-09-23 16:05:48">
+``` 
+### Ex2)
+```
+irb(main):018:0> User.all.class
+=> User::ActiveRecord_Relation
+```
+
+### Ex3)
+```
+irb(main):020:0> User.all.length
+  User Load (0.4ms)  SELECT "users".* FROM "users"
+=> 2
+```
+
