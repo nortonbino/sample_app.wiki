@@ -111,3 +111,31 @@ irb(main):035:0> user.save
    (0.2ms)  RELEASE SAVEPOINT active_record_1
 => true
 ```
+
+## 6.2.1
+
+### Ex3) 
+```
+irb(main):001:0> n = User.new
+=> #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil>
+irb(main):002:0> n.name = "Issao"
+=> "Issao"
+irb(main):003:0> n.email = "ijas@jais.ccas"
+=> "ijas@jais.ccas"
+irb(main):004:0> n.save
+   (0.2ms)  begin transaction
+  SQL (0.3ms)  INSERT INTO "users" ("name", "email", "created_at", "updated_at") VALUES (?, ?, ?, ?)  [["name", "Issao"], ["email", "ijas@jais.ccas"], ["created_at", "2017-09-23 16:26:39.365744"], ["updated_at", "2017-09-23 16:26:39.365744"]]
+   (74.7ms)  commit transaction
+=> true
+irb(main):005:0> n.valid?
+=> true
+```
+### Ex2)
+```
+irb(main):009:0> user = User.find(1)
+  User Load (0.5ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 1], ["LIMIT", 1]]
+=> #<User id: 1, name: "Issao", email: "ijas@jais.ccas", created_at: "2017-09-23 16:26:39", updated_at: "2017-09-23 16:26:39">
+irb(main):010:0> user.valid?
+=> true
+```
+
