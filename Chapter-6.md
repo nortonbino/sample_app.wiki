@@ -139,3 +139,23 @@ irb(main):010:0> user.valid?
 => true
 ```
 
+## 6.2.2
+
+### Ex1) 
+```
+irb(main):001:0> u = User.new
+=> #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil>
+irb(main):002:0> u.valid?
+=> false
+
+
+irb(main):003:0> u.errors.full_messages
+=> ["Name can't be blank", "Email can't be blank"]
+
+```
+
+### Ex2)
+```
+irb(main):005:0> u.errors.messages
+=> {:name=>["can't be blank"], :email=>["can't be blank"]}
+```
