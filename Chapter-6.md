@@ -175,3 +175,25 @@ irb(main):002:0> u.valid?
 irb(main):003:0> u.errors.messages
 => {:name=>["is too long (maximum is 50 characters)"], :email=>["is too long (maximum is 255 characters)"]}
 ```
+
+## 6.3.2
+
+### Ex1) 
+```
+irb(main):001:0> u = User.new
+=> #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil, password_digest: nil>
+irb(main):002:0> u.name = "norton"
+=> "norton"
+irb(main):003:0> u.email = "norton@jasa.scs"
+=> "norton@jasa.scs"
+irb(main):004:0> u.valid?
+  User Exists (0.2ms)  SELECT  1 AS one FROM "users" WHERE LOWER("users"."email") = LOWER(?) LIMIT ?  [["email", "norton@jasa.scs"], ["LIMIT", 1]]
+=> false
+
+```
+
+### Ex2) 
+```
+irb(main):005:0> u.errors.messages
+=> {:password=>["can't be blank"]}
+```
