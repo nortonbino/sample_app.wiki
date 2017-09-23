@@ -79,3 +79,35 @@ irb(main):020:0> User.all.length
 => 2
 ```
 
+## 6.1.5
+
+### Ex1) 
+```
+irb(main):030:0> user.name = "Norton"
+=> "Norton"
+irb(main):031:0> user.save
+   (0.2ms)  SAVEPOINT active_record_1
+  SQL (0.4ms)  UPDATE "users" SET "name" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["name", "Norton"], ["updated_at", "2017-09-23 16:20:18.196263"], ["id", 1]]
+   (0.2ms)  RELEASE SAVEPOINT active_record_1
+=> true
+```
+
+## Ex2)
+```
+irb(main):032:0> user.update_attribute(:email, "norton@example.com")
+   (0.2ms)  SAVEPOINT active_record_1
+  SQL (0.6ms)  UPDATE "users" SET "email" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["email", "norton@example.com"], ["updated_at", "2017-09-23 16:21:34.834345"], ["id", 1]]
+   (0.2ms)  RELEASE SAVEPOINT active_record_1
+=> true
+```
+
+## Ex3)
+```
+irb(main):034:0> user.created_at = 1.year.ago
+=> Fri, 23 Sep 2016 16:23:14 UTC +00:00
+irb(main):035:0> user.save
+   (0.2ms)  SAVEPOINT active_record_1
+  SQL (0.3ms)  UPDATE "users" SET "created_at" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["created_at", "2016-09-23 16:23:14.868673"], ["updated_at", "2017-09-23 16:23:25.341497"], ["id", 1]]
+   (0.2ms)  RELEASE SAVEPOINT active_record_1
+=> true
+```
