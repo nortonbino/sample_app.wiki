@@ -197,3 +197,28 @@ irb(main):004:0> u.valid?
 irb(main):005:0> u.errors.messages
 => {:password=>["can't be blank"]}
 ```
+
+## 6.3.3
+
+### Ex1)
+```
+irb(main):001:0> u = User.new
+=> #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil, password_digest: nil>
+irb(main):002:0> u.name = "Norton"
+=> "Norton"
+irb(main):003:0> u.email = "norton@ajsd.ash"
+=> "norton@ajsd.ash"
+irb(main):005:0> u.password = "aaaa"
+=> "aaaa"
+irb(main):006:0> u.password_confirmation = "aaaa"
+=> "aaaa"
+irb(main):007:0> u.valid?
+  User Exists (0.2ms)  SELECT  1 AS one FROM "users" WHERE LOWER("users"."email") = LOWER(?) LIMIT ?  [["email", "norton@ajsd.ash"], ["LIMIT", 1]]
+=> false
+```
+
+### Ex2)
+```
+irb(main):008:0> u.errors.messages
+=> {:password=>["is too short (minimum is 6 characters)"]}
+```
