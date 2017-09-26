@@ -147,3 +147,7 @@ irb(main):001:0> User.find_by(email: "norton@norton.com")
 
 ### Ex2) Yes.
 
+## 7.5.3
+
+### Ex1) https://fierce-retreat-26166.herokuapp.com/
+
